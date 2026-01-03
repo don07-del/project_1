@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  background: #020617;
+  padding: 30px;
+  border-radius: 14px;
+  width: 650px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  color: white;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+select, input {
+  padding: 6px 10px;
+  background: #020617;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 6px;
+}
+
+button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.secondary {
+  background: #475569;
+  color: white;
+}
+
+/* Shape container */
+#shapeContainer {
+  display: grid;
+    grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  justify-items: center;
+}
+
+
+/* Base shape */
+ .shape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+
+  color: #020617;
+}
+
+
+/* Variants */
+.square {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  
+}
+
+.rectangle {
+  width: 100px;
+  height: 50px;
+  border-radius: 6px;
+
+}
+
+
+.triangle {
+  width: 80px;
+  height: 70px;
+
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 8px;
+  font-weight: bold;
+  color: #020617;
+}
+
+

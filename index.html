@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shape Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Shape Designer</h2>
+
+    <div class="controls">
+      <select id="shapeSelect">
+  <option value="">Select shape</option>
+  <option value="circle">Circle</option>
+  <option value="square">Square</option>
+  <option value="rectangle">Rectangle</option>
+  <option value="triangle">Triangle</option>
+</select>
+
+
+      <input
+        type="number"
+        id="countInput"
+        placeholder="Count"
+        min="1"
+        max="infinite"
+      >
+      <input type="color" id="colorInput" value="#bae6fd">
+
+
+      <button id="generateBtn" class="primary">Generate</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+    </div>
+
+    <div id="shapeContainer" class="shapes"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
